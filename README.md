@@ -1,5 +1,5 @@
 # 📚 Data Warehouse para Rede de Livrarias
-🎥 **Vídeo de apresentação:** https://youtu.be/7UnJIWphj9Y?si=JS3-efci-1goTzOh
+
 <img width="1456" height="824" alt="image" src="https://github.com/user-attachments/assets/6be03c92-81e7-4675-8483-e05599095cab" />
 
 
