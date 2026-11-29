@@ -79,7 +79,7 @@ ORDER BY t.ano, t.trimestre, li.nome;
 
 | Parte | Responsável |
 |---|---|
-| Tabela desenhada: Bruno Henrique |
+| Tabela desenhada | Bruno Henrique |
 | Tarefa 3: modelo dimensional e criação do schema do DW | Felipe Ramos |
 | Tarefa 4: banco de origem, dados de exemplo e carga (ETL) | Otávio Augusto Batista Santos Filho |
 
